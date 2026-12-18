@@ -6,7 +6,7 @@ I'm a Senior Backend Developer, networking specialist, and hardware/RF enthusias
 
 • Languages: C#, C/C++, Java, JavaScript
 • Backend & Infrastructure: Docker, Linux, REST APIs, distributed systems
-• Networking & ISP Background: Hands-on experience building and maintaining a local wireless ISP network on PLD Linux — low-level L2/L3 traffic control, filtering, and shaping (iptables, ebtables, iproute2), backed by CCNA & CCNP knowledge
+• Networking & ISP Background: Hands-on experience building and maintaining a local wireless ISP network on Linux — low-level L2/L3 traffic control, filtering, and shaping (iptables, ebtables, iproute2), backed by CCNA & CCNP knowledge
 • Open Source: Supporter and contributor to open-source software and open hardware projects
 
 🔧 Hobbyist Electronics, Embedded & RF
@@ -20,7 +20,7 @@ I'm a Senior Backend Developer, networking specialist, and hardware/RF enthusias
 🚀 Featured Projects
 
 • UVTimer — A modern BLE-controlled replacement for legacy NE555 analog timers in UV exposure lamps, built for precise DIY PCB photoresist and solder mask curing. Includes custom KiCad schematics/PCB, C++ firmware, and a companion Android app.
-• Atari-Cross-Mintelf — Dockerized build environment and VS Code Devcontainer featuring Vincent Rivière's m68k-atari-mintelf cross-compiler toolchain and Hatari integration for developing and debugging Atari ST software in C and assembly.
+• Atari-Cross-Mintelf — Dockerized build environment and VS Code Devcontainer featuring Vincent Rivière's & Thorsten Otto's m68k-atari-mintelf cross-compiler toolchain and Hatari integration for developing and debugging Atari ST software in C and assembly.
 
 📡 Contact & Links
 
